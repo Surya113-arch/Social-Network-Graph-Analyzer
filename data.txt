@@ -1,0 +1,13 @@
+# Users
+Kiran
+Anjali
+Surya
+Rahul
+Meena
+
+# Friendships
+Kiran,Anjali
+Kiran,Surya
+Anjali,Rahul
+Anjali,Meena
+Surya,Rahul
